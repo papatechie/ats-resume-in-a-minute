@@ -1,0 +1,33 @@
+{
+  "type": "cover",
+  "header": {
+    "name": "[YOUR_NAME]",
+    "contact": "[YOUR_CITY]   |   [YOUR_PHONE]   |   [YOUR_EMAIL]"
+  },
+  "date": "[Month D, YYYY]",
+  "body": [
+    {
+      "p": "Dear Hiring Manager,"
+    },
+    {
+      "p": "[Opening: role, job ID, strongest proof point]"
+    },
+    {
+      "p": "Here is what I would bring to [team]:"
+    },
+    {
+      "bullets": [
+        "**[Lead-in]:** [evidence]",
+        "**[Lead-in]:** [evidence]"
+      ]
+    },
+    {
+      "p": "[Honest gaps and logistics; work-arrangement line verbatim]"
+    },
+    {
+      "p": "[Company-specific close]"
+    }
+  ],
+  "closing": "Kind regards,",
+  "signature": "[YOUR_NAME]"
+}

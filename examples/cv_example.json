@@ -1,0 +1,80 @@
+{
+  "type": "cv",
+  "header": {
+    "name": "Alex Morgan",
+    "headline": "Director of IT Operations  |  Service Delivery  |  Cloud & Workplace Technology",
+    "keywords": "IT Service Management  ·  ITIL  ·  Microsoft 365 & Intune  ·  Vendor Management  ·  Budget Ownership  ·  Team Leadership",
+    "contact": "Springfield, IL   |   (555) 010-2030   |   alex.morgan@example.com"
+  },
+  "sections": [
+    {
+      "title": "Professional Summary",
+      "paragraphs": [
+        "IT operations leader with 15 years in enterprise technology, running service desks, end-user computing and infrastructure for organizations of 2,000 to 20,000 people. Leads teams of 60+ across onshore and offshore locations and owns budgets up to $12M.",
+        "Known for turning reactive support into measured, proactive service: first-call resolution up **25%**, incident volume down **30%** and satisfaction above 90%. ITIL 4 Foundation and PMP certified."
+      ]
+    },
+    {
+      "title": "Core Competencies",
+      "labeled": [
+        ["Service Desk Leadership", "Intake, triage and escalation models; SLA design and reporting; outsourced provider management"],
+        ["Workplace Technology", "Microsoft 365, Intune and device lifecycle; onboarding and offboarding; conference-room AV"],
+        ["Operations & Budget", "Annual plans, vendor contracts and invoice validation; $12M budget; cost per user reporting"]
+      ]
+    },
+    {
+      "title": "Technical Skills",
+      "labeled": [
+        ["Platforms", "ServiceNow, Jira Service Management, Microsoft 365, Intune, Azure AD"],
+        ["Methods", "ITIL 4, Agile, Lean, PMP-style program governance"]
+      ]
+    },
+    {
+      "title": "Professional Experience",
+      "roles": [
+        {
+          "org": "Northwind Health  |  Springfield, IL",
+          "dates": "Mar 2021 to Present",
+          "subtitle": "Director, IT Operations   ·   12,000 users across 18 sites",
+          "bullets": [
+            "Rebuilt the service desk model with tiered triage and a knowledge base, raising first-call resolution **25%** in 12 months.",
+            "Led a 6,000-device refresh in four months with zero unplanned downtime, coordinating three hardware vendors.",
+            "Introduced a self-service portal and AI-assisted answers that cut ticket volume **18%**."
+          ]
+        },
+        {
+          "org": "Contoso Consulting  |  Chicago, IL",
+          "dates": "Jun 2012 to Feb 2021",
+          "subtitle": "Placed with Contoso's clients across successive engagements. Progression: Service Delivery Manager, Senior Delivery Manager.",
+          "assignments": [
+            {
+              "heading": "Client Assignment: Retail, Fabrikam Stores, 900 Locations",
+              "role": "Senior Delivery Manager   ·   $20M managed-services contract",
+              "groups": [
+                {
+                  "label": "Technical Execution",
+                  "bullets": [
+                    "Moved store support to remote-first diagnostics, cutting field dispatches **30%**."
+                  ]
+                },
+                {
+                  "label": "Leadership",
+                  "bullets": [
+                    "Led 45 engineers across two countries; renewed the contract twice without a competitive bid."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Education & Certifications",
+      "paragraphs": [
+        "**B.S. Information Systems**, State University",
+        "PMP  |  ITIL 4 Foundation  |  Microsoft 365 Certified: Endpoint Administrator"
+      ]
+    }
+  ]
+}

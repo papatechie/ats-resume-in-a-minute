@@ -1,0 +1,22 @@
+{
+  "type": "cover",
+  "header": {
+    "name": "Alex Morgan",
+    "contact": "Springfield, IL   |   (555) 010-2030   |   alex.morgan@example.com"
+  },
+  "date": "January 15, 2027",
+  "body": [
+    {"p": "Dear Hiring Manager,"},
+    {"p": "I am applying for the Director of IT Operations role at Tailspin Logistics. I bring 15 years in enterprise technology, most recently running IT operations for a 12,000-person health system, where I raised first-call resolution 25% and cut ticket volume 18%."},
+    {"p": "Here is what I would bring to Tailspin:"},
+    {"bullets": [
+      "**Service desk results:** I rebuilt a service desk around tiered triage and a knowledge base, and held an outsourced provider to its service levels.",
+      "**Device lifecycle at scale:** I led a 6,000-device refresh in four months with zero unplanned downtime.",
+      "**Budget ownership:** I manage a $12M operating budget and report cost per user to the executive team every quarter."
+    ]},
+    {"p": "To be open about gaps: I have not worked in logistics before, though I have supported 900 retail locations with field operations similar to a distribution network."},
+    {"p": "I would welcome the chance to discuss how I can help Tailspin's teams get reliable technology as the company grows."}
+  ],
+  "closing": "Kind regards,",
+  "signature": "Alex Morgan"
+}

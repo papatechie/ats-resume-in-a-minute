@@ -1,0 +1,88 @@
+{
+  "type": "cv",
+  "header": {
+    "name": "[YOUR_NAME]",
+    "headline": "[TARGET ROLE]  |  [FOCUS AREA]  |  [FOCUS AREA]",
+    "keywords": "[KEYWORD]  ·  [KEYWORD]  ·  [KEYWORD]",
+    "contact": "[YOUR_CITY]   |   [YOUR_PHONE]   |   [YOUR_EMAIL]"
+  },
+  "sections": [
+    {
+      "title": "Professional Summary",
+      "paragraphs": [
+        "[Paragraph 1: years, sectors, technical-execution foundation scaled into leadership]",
+        "[Paragraph 2: what you do for this role, certifications]"
+      ]
+    },
+    {
+      "title": "Core Competencies",
+      "labeled": [
+        [
+          "[Competency in the posting's terms]",
+          "[evidence-backed detail]"
+        ]
+      ]
+    },
+    {
+      "title": "Technical Skills",
+      "labeled": [
+        [
+          "[Skill area]",
+          "[tools and methods]"
+        ]
+      ]
+    },
+    {
+      "title": "Professional Experience",
+      "roles": [
+        {
+          "org": "[CURRENT EMPLOYER]  |  [CITY, ST]",
+          "dates": "[Mon YYYY] to Present",
+          "subtitle": "[Title]   ·   [scope]",
+          "bullets": [
+            "[bullet]"
+          ]
+        },
+        {
+          "org": "[CONSULTING OR SERVICES EMPLOYER]  |  [CITY, ST]",
+          "dates": "[Mon YYYY] to [Mon YYYY]",
+          "subtitle": "Placed with [EMPLOYER]'s clients across successive engagements. Progression: [Title], [Title].",
+          "assignments": [
+            {
+              "heading": "[EMPLOYER] Assignment: [Sector], [Client], [Scale]",
+              "role": "[Title on record]   ·   [portfolio size]",
+              "groups": [
+                {
+                  "label": "Technical Execution",
+                  "bullets": [
+                    "[bullet]"
+                  ]
+                },
+                {
+                  "label": "Leadership",
+                  "bullets": [
+                    "[bullet]"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Earlier Career",
+      "paragraphs": [
+        "[Employer, Title (YYYY to YYYY)]   |   ..."
+      ]
+    },
+    {
+      "title": "Education & Certifications",
+      "paragraphs": [
+        "**[Degree]**, [Institution]",
+        "[Cert]  |  [Cert]",
+        "**In progress:** [Cert]"
+      ]
+    }
+  ]
+}
